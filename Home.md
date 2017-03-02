@@ -1,6 +1,6 @@
 ## VAPP - The Berkeley Verilog-A Parser and Processor
 VAPP is a [MATLAB](https://www.mathworks.com/products/matlab.html) tool that translates Verilog-A device models into [ModSpec](https://doi.org/10.1109/ICCAD.2011.6105356). There is also a fork that works with [Octave](https://www.gnu.org/software/octave/).
-VAPP is a subproject of the Berkeley Model and Algorithm Prototyping Platform ([MAPP](https://github.com/jaijeet/MAPP)).
+VAPP is a subproject of the Berkeley Model and Algorithm Prototyping Platform ([MAPP](https://github.com/jaijeet/MAPP/wiki)).
 
 ## Download and Installation
 The current release of VAPP is: _2017-02-27-release_.
