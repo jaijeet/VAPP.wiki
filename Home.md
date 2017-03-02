@@ -12,7 +12,6 @@ Non git users can access a zip file containing the latest VAPP snapshot using th
 
 For further instructions about installing VAPP, please refer to the README on Github or in the zip files provided in the links above.
 
-
 ## The Purpose of VAPP
 [Device models](https://en.wikipedia.org/wiki/Semiconductor_device_modeling) are used by simulators as computational representations of physical devices.
 Most device models are written in the application specific language [Verilog-A](https://en.wikipedia.org/wiki/Verilog-AMS).
@@ -23,7 +22,7 @@ It has to be converted into a [DAE](https://en.wikipedia.org/wiki/Differential_a
 VAPP takes a Verilog-A file as input and computes an internal DAE representation of the device code.
 It then prints out the model equations using the [ModSpec](https://doi.org/10.1109/ICCAD.2011.6105356) API.
 
-ModSpec models can be directly executed, probed, debugged without the need of a specific simulator.
+ModSpec models can be directly executed, probed, debugged without the need for a specific simulator.
 They can also be used in various simulations/analyses using [MAPP](https://github.com/jaijeet/MAPP).
 
 ## Device Model Development Workflow using MAPP and VAPP
