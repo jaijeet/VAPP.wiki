@@ -3,7 +3,9 @@ VAPP is a [MATLAB](https://www.mathworks.com/products/matlab.html) tool that tra
 VAPP is a subproject of the Berkeley Model and Algorithm Prototyping Platform ([MAPP](https://github.com/jaijeet/MAPP)).
 
 ## Download and Installation
-Git users please refer to the README at the [VAPP Github main page](https://github.com/jaijeet/VAPP).
+The current release of VAPP is: _2017-02-27-release_.
+
+Git users, please refer to the README on the [VAPP Github main page](https://github.com/jaijeet/VAPP).
 
 Non git users can access a zip file containing the latest VAPP snapshot using the following links.
 
@@ -14,21 +16,18 @@ For further instructions about installing VAPP, please refer to the README on Gi
 
 ## The Purpose of VAPP
 [Device models](https://en.wikipedia.org/wiki/Semiconductor_device_modeling) are used by simulators as computational representations of physical devices.
-Most device models are written in the application specific language [Verilog-A](https://en.wikipedia.org/wiki/Verilog-AMS).
-Verilog-A is a high level language that uses an abstract node/branch based representation to describe device dynamics.
-Native Verilog-A code is not executable.
-It has to be converted into a [DAE](https://en.wikipedia.org/wiki/Differential_algebraic_equation) format before it can be executed.
-
-VAPP takes a Verilog-A file as input and computes an internal DAE representation of the device code.
-It then prints out the model equations using the [ModSpec](https://doi.org/10.1109/ICCAD.2011.6105356) API.
-
-ModSpec models can be directly executed, probed, debugged without the need for a specific simulator.
-They can also be used in various simulations/analyses using [MAPP](https://github.com/jaijeet/MAPP).
+Most device models today are written in the [Verilog-A](https://en.wikipedia.org/wiki/Verilog-AMS), a general-purpose industry-standard, high-level language for analog behavioral modelling and simulation.
+Devices model descriptions in Verilog-A use an abstract node/branch based representation to describe device dynamics.
+Verilog-A code is not directly executable; it needs to be translated to code that is specific to simulators that support Verilog-A.
+This makes Verilog-A models difficult to test or debug independent of a given simulator, particularly closed-source/commercial ones; the problem is compounded by  inconsistencies between different simulators' interpretation of Verilog-A.
+To alleviate this issue, our [MAPP](https://github.com/jaijeet/MAPP/wiki) project includes an open, standalone, low-level device description API named ModSpec, with implementations available in MATLAB and (soon) C++.
+VAPP translates Verilog-A device models (with certain syntax restrictions, as well as enhancements) to the differential-algebraic (DAE) DAE representation that underlies ModSpec, and then prints out ModSpec code (currently, only in MATLAB).
+The translated ModSpec code is human-readable (to an extent similar to the source Verilog-A code), executable standalone (without the need for any specific simulator), and also immediately usable by any simulator that supports the ModSpec API (currently, [MAPP](https://github.com/jaijeet/MAPP/wiki) and (soon to be released) [Xyce](https://xyce.sandia.gov/)).
 
 ## Device Model Development Workflow using MAPP and VAPP
 [[images/diag-mapp_development_flow.png]]
 
-The above graphic shows a workflow for device model developers who want to be able to develop models in a computational environment such as MATLAB and then publish them using Verilog-A.
+The above graphic shows a suggested workflow for device model developers who want to develop models in a computational environment such as MATLAB and then publish them using Verilog-A.
 In the first step, model developers implement, test and debug their model code using ModSpec in MATLAB/Octave.
 Second, robust model code is then ported to Verilog-A manually.
 Third, the Verilog-A model is converted back into ModSpec using VAPP so that the Verilog-A code can be validated by comparing the translated code against the original ModSpec code.
