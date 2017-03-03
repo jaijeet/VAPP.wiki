@@ -78,7 +78,10 @@ The following models are available within the examples.
 * [VBIC](http://www.designers-guide.org/VBIC/)
 
 ## Octave Compatibility
-We maintain a separate *Octave compatible* branch in the VAPP repo.  
+We maintain a separate *Octave compatible* branch in the VAPP repo.
+The reason for a separate branch is that Octave does not (yet) support a number of object-oriented programming constructs that recent versions of MATLAB does, and that are used by VAPP for better program structuring and efficiency.
+The Octave-compatible version of VAPP runs more slowly than the main version.
+
 To obtain the Octave compatible version of VAPP, please choose one of the options below.
 
 *   **Option 1: Use git**
