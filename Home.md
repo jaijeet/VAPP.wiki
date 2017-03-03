@@ -95,9 +95,12 @@ To obtain the Octave compatible version of VAPP, please choose one of the option
     ```
     git checkout 2017-02-27-release-github-Octave_compatible 
     ```
+    Then, follow the instructions in README.
 
 *   **Option 2: Download a snapshot zip file**
     
-    Download a snapshot of the Octave compatible VAPP using the link below.
+    Download a snapshot of the Octave compatible VAPP using this link: [VAPP-2017-02-27-Octave_compatible.zip](https://github.com/jaijeet/VAPP/archive/2017-02-27-release-github-Octave_compatible.zip).
 
-    [VAPP-2017-02-27-Octave_compatible](https://github.com/jaijeet/VAPP/archive/2017-02-27-release-github-Octave_compatible.zip)
+    Unzip the downloaded file, enter the created directory, and follow the instructions in README.
+
+
