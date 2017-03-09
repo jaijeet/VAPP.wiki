@@ -17,7 +17,6 @@ For further instructions about installing VAPP, please refer to the README on Gi
 ## The Purpose of VAPP
 [Device models](https://en.wikipedia.org/wiki/Semiconductor_device_modeling) are used by simulators as computational representations of physical devices.
 Most device models today are written in [Verilog-A](https://en.wikipedia.org/wiki/Verilog-AMS), a general-purpose, industry-standard, high-level language for analog behavioral modelling and simulation.
-Device model descriptions in Verilog-A use an abstract node/branch based representation to describe device dynamics.
 Verilog-A code is not directly executable; it needs to be translated to simulator-specific code that can only be run as part of one of the simulator's analyses.
 This makes Verilog-A models difficult to test or debug independent of a given simulator, particularly closed-source/commercial ones; the problem is compounded by  inconsistencies between different simulators' interpretations of Verilog-A.
 
@@ -63,8 +62,7 @@ help VAPPexamples
 
 ## Examples
 
-VAPP comes with extensive examples.
-These examples are located in the examples directory.
+VAPP comes with a suite of examples.
 Each example consists of a different model and a MAPP script to perform an analysis using that model.
 The following models are available within the examples.
 
