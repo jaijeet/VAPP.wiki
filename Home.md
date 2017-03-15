@@ -18,7 +18,7 @@ For further instructions about installing VAPP, please refer to the README on Gi
 [Device models](https://en.wikipedia.org/wiki/Semiconductor_device_modeling) are used by simulators as computational representations of physical devices.
 Most device models today are written in [Verilog-A](https://en.wikipedia.org/wiki/Verilog-AMS), a general-purpose, industry-standard, high-level language for analog behavioral modelling and simulation.
 Verilog-A code is not directly executable; it needs to be translated to simulator-specific code that can only be run within the simulator's analyses.
-This makes Verilog-A models difficult to test or debug independent of a given simulator, particularly closed-source/commercial ones; the problem is compounded by  inconsistencies between different simulators' interpretations of Verilog-A.
+This makes Verilog-A models difficult to test or debug independent of a given simulator, particularly within closed-source/commercial ones; the problem is compounded by  inconsistencies between different simulators' interpretations of Verilog-A.
 
 To alleviate this issue, our [MAPP](https://github.com/jaijeet/MAPP/wiki) project includes an open, standalone, low-level device description API named ModSpec, with implementations available in MATLAB and (soon) C++.
 VAPP translates Verilog-A device models (with certain syntax restrictions, as well as enhancements) to a differential-algebraic equation (DAE) representation that underlies ModSpec, then prints out ModSpec code (currently, only in MATLAB).
